@@ -6,7 +6,7 @@ Questions cover every front, not just Western Europe: Russia and the Eastern Fro
 
 ## Features
 
-- **450 questions** across 14 categories, each with a short "From the archive" fact after you answer
+- **550 questions** across 16 categories, each with a short "From the archive" fact after you answer
 - Rounds of 10, picked from one front or mixed across all of them
 - Answers shuffled every time; questions you have already seen are skipped until a front is used up
 - Military rank and per-front score at the end of each round
@@ -32,6 +32,8 @@ Questions cover every front, not just Western Europe: Russia and the Eastern Fro
 | World geography | `world` | 20 |
 | Europe | `europe` | 50 |
 | Africa | `africa` | 50 |
+| Asia | `asia` | 50 |
+| The Americas | `americas` | 50 |
 
 ## Project structure
 
