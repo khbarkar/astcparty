@@ -22,10 +22,12 @@
     { id: 'interwar', chip: '1919–1954', title: 'Treaties, Crises and Aftermath', meta: 'Versailles to Dien Bien Phu', img: 'interwar' },
     { id: 'geo', chip: 'Geography', title: 'Then and Now: Borders, Names, Places', meta: 'Danzig, Saigon, Königsberg', img: 'map' },
     { id: 'world', chip: 'Geography', title: 'World Geography: Capitals, Rivers, Peaks', meta: 'Every continent', img: 'world' },
+    { id: 'europe', chip: 'Geography', title: 'Europe: Capitals, Rivers and Borders', meta: 'Lisbon to the Urals', img: 'europe' },
+    { id: 'africa', chip: 'Geography', title: 'Africa: Deserts, Rivers and Capitals', meta: 'The Nile to the Cape', img: 'africa' },
   ];
 
   // Photos used until a category gets its own image in img/.
-  const PHOTO_FALLBACK = { sea: 'anzac', air: 'results', leaders: 'interwar', world: 'map' };
+  const PHOTO_FALLBACK = { sea: 'anzac', air: 'results', leaders: 'interwar', world: 'map', europe: 'map', africa: 'results', asia: 'pacific', americas: 'map', oceania: 'anzac' };
 
   const RANKS = [
     [10, 'Field Marshal', 'A perfect round. The archive has nothing left to teach you.'],
