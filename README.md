@@ -70,13 +70,11 @@ Then visit http://localhost:8000. Deep links: `/#fronts` opens the front list, `
 
 ## Deploy
 
-Hosted on Cloudflare Pages, connected to this repository:
+Hosted on Cloudflare Workers (static assets), connected to this repository. Settings live in `wrangler.jsonc`; files listed in `.assetsignore` are not published.
 
-- Framework preset: **None**
-- Build command: *(empty)*
-- Build output directory: `/`
+- Deploy command: `npx wrangler deploy`
 
-Every push to `main` deploys automatically. The custom domain `astc.party` is set under the Pages project's **Custom domains**.
+Every push to `main` deploys automatically. The custom domain `astc.party` is set under the Worker's **Settings → Domains & Routes**.
 
 ## Photos
 

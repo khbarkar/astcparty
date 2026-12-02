@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers static-assets deployment for astc.party.
+  // The whole repo root is the site; files listed in .assetsignore are not published.
+  "name": "astcparty",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
