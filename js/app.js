@@ -16,9 +16,16 @@
     { id: 'med', chip: 'WW1 · WW2', title: 'Italy, the Alps and the Mediterranean', meta: 'Isonzo to Monte Cassino, North Africa', img: 'italy' },
     { id: 'commonwealth', chip: 'WW1 · WW2', title: 'Australia, NZ & the Commonwealth', meta: 'Gallipoli to Kokoda', img: 'anzac' },
     { id: 'homefront', chip: 'WW1 · WW2', title: 'Home Fronts, Codebreakers and Resistance', meta: 'Bletchley Park to Vemork', img: 'homefront' },
+    { id: 'sea', chip: 'WW1 · WW2', title: 'War at Sea: Dreadnoughts to U-boats', meta: 'Jutland, the Atlantic, the Pacific', img: 'sea' },
+    { id: 'air', chip: 'WW1 · WW2', title: 'War in the Air: Aces, Bombers and the Blitz', meta: 'The Red Baron to the B-29', img: 'air' },
+    { id: 'leaders', chip: 'WW1 · WW2', title: 'Leaders and Commanders', meta: 'Clemenceau to Chiang Kai-shek', img: 'leaders' },
     { id: 'interwar', chip: '1919–1954', title: 'Treaties, Crises and Aftermath', meta: 'Versailles to Dien Bien Phu', img: 'interwar' },
     { id: 'geo', chip: 'Geography', title: 'Then and Now: Borders, Names, Places', meta: 'Danzig, Saigon, Königsberg', img: 'map' },
+    { id: 'world', chip: 'Geography', title: 'World Geography: Capitals, Rivers, Peaks', meta: 'Every continent', img: 'world' },
   ];
+
+  // Photos used until a category gets its own image in img/.
+  const PHOTO_FALLBACK = { sea: 'anzac', air: 'results', leaders: 'interwar', world: 'map' };
 
   const RANKS = [
     [10, 'Field Marshal', 'A perfect round. The archive has nothing left to teach you.'],
@@ -57,8 +64,11 @@
   function fmt(n) { return n.toLocaleString('en-US'); }
 
   function photo(name, shot, cls) {
-    // Real photos go in img/<name>.jpg; until then the grey placeholder shows.
-    return `<div class="photo ${cls || ''}" data-shot="${esc(shot)}"><img src="img/${name}.jpg" alt="" loading="lazy" onerror="this.remove()"></div>`;
+    // Photos live in img/<name>.jpg. A missing photo falls back to a related one,
+    // and if that is missing too, the grey placeholder shows.
+    const fb = PHOTO_FALLBACK[name];
+    const onerror = fb ? `if(this.dataset.fb){this.src='img/'+this.dataset.fb+'.jpg';this.dataset.fb=''}else{this.remove()}` : 'this.remove()';
+    return `<div class="photo ${cls || ''}" data-shot="${esc(shot)}"><img src="img/${name}.jpg" alt="" loading="lazy" ${fb ? `data-fb="${fb}"` : ''} onerror="${onerror}"></div>`;
   }
 
   function bar(paper) {
