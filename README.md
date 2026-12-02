@@ -6,7 +6,7 @@ Questions cover every front, not just Western Europe: Russia and the Eastern Fro
 
 ## Features
 
-- **550 questions** across 16 categories, each with a short "From the archive" fact after you answer
+- **650 questions** across 17 categories, each with a short "From the archive" fact after you answer
 - Rounds of 10, picked from one front or mixed across all of them
 - Answers shuffled every time; questions you have already seen are skipped until a front is used up
 - Military rank and per-front score at the end of each round
@@ -24,8 +24,8 @@ Questions cover every front, not just Western Europe: Russia and the Eastern Fro
 | Italy, the Alps and the Mediterranean | `med` | 35 |
 | Australia, NZ & the Commonwealth | `commonwealth` | 30 |
 | Home fronts, codebreakers and resistance | `homefront` | 30 |
-| War at sea | `sea` | 20 |
-| War in the air | `air` | 20 |
+| War at sea | `sea` | 45 |
+| War in the air | `air` | 45 |
 | Leaders and commanders | `leaders` | 20 |
 | Treaties, crises and aftermath (1919–1954) | `interwar` | 30 |
 | Geography: then and now | `geo` | 40 |
@@ -34,6 +34,7 @@ Questions cover every front, not just Western Europe: Russia and the Eastern Fro
 | Africa | `africa` | 50 |
 | Asia | `asia` | 50 |
 | The Americas | `americas` | 50 |
+| Oceania | `oceania` | 50 |
 
 ## Project structure
 

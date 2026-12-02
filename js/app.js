@@ -26,6 +26,7 @@
     { id: 'africa', chip: 'Geography', title: 'Africa: Deserts, Rivers and Capitals', meta: 'The Nile to the Cape', img: 'africa' },
     { id: 'asia', chip: 'Geography', title: 'Asia: Mountains, Rivers and Capitals', meta: 'Everest to the Strait of Malacca', img: 'asia' },
     { id: 'americas', chip: 'Geography', title: 'The Americas: From Alaska to Cape Horn', meta: 'North, Central and South America', img: 'americas' },
+    { id: 'oceania', chip: 'Geography', title: 'Oceania: Australia, NZ and the Pacific', meta: 'Uluru to Easter Island', img: 'oceania' },
   ];
 
   // Photos used until a category gets its own image in img/.
