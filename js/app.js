@@ -162,7 +162,7 @@
       <div class="tags"><span class="chip">${esc(f.chip)}</span>${q.tag ? `<span class="chip ghost">${esc(q.tag)}</span>` : ''}</div>
       <h1 class="q">${esc(q.q)}</h1>
       <div class="answers" role="group" aria-label="Answers">
-        ${q.options.map((o, k) => `<button class="answer" data-pick="${k}" ${k === 0 ? 'data-autofocus' : ''}><span class="key">${'ABCD'[k]}</span>${esc(o)}</button>`).join('')}
+        ${q.options.map((o, k) => `<button class="answer" data-pick="${k}"><span class="key">${'ABCD'[k]}</span>${esc(o)}</button>`).join('')}
       </div>
     </main>`);
   }
@@ -271,5 +271,8 @@
     if (k !== undefined && document.querySelector(`[data-pick="${k}"]`)) pick(k);
   });
 
-  home();
+  // Deep links: astc.party/#fronts opens the front list, #quick starts a mixed round.
+  if (location.hash === '#fronts') fronts();
+  else if (location.hash === '#quick') start(null);
+  else home();
 })();

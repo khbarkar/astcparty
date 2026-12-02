@@ -155,14 +155,14 @@ body.paper #app .bar { background: var(--paper); }
 body:not(.paper) #app .bar { background: var(--ink); }
 
 /* Home */
-.hero { position: relative; min-height: 470px; margin-top: 8px; }
+.hero { position: relative; min-height: 400px; margin-top: 8px; }
 .hero .poster { position: relative; z-index: 1; margin-top: 120px; }
 .hero .film { position: absolute; z-index: 2; right: -36px; top: 0; width: 66%; transform: rotate(-9deg); }
 .hero .film .photo { aspect-ratio: 4 / 3; }
 .hero .poster .line2 { display: block; }
 @media (prefers-reduced-motion: no-preference) {
   .hero .film { animation: drop .9s cubic-bezier(.2,.8,.2,1) both; }
-  @keyframes drop { from { transform: translateY(-24px) rotate(-3deg); opacity: .4; } to { transform: rotate(-9deg); opacity: 1; } }
+  @keyframes drop { from { transform: translateY(-24px) rotate(-3deg); } to { transform: rotate(-9deg); } }
 }
 .stats { display: flex; gap: 22px; flex-wrap: wrap; font-family: var(--font-mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; opacity: .8; }
 .stats b { display: block; font-family: var(--font-display); font-size: 30px; font-weight: 400; letter-spacing: 0; color: var(--red); }
@@ -232,3 +232,6 @@ body:not(.paper) #app .bar { background: var(--ink); }
 .sheet nav button:hover { color: var(--red); }
 .sheet nav .close { align-self: flex-end; font: 600 15px var(--font-body); text-transform: none; min-height: var(--tap); }
 .sheet nav p { margin-top: auto; font-size: 14px; opacity: .6; }
+
+/* Hide placeholder caption once the real photo is there */
+.photo:has(img)::after { display: none; }
